@@ -1,0 +1,270 @@
+{
+  "clientes": [
+    {
+      "id": "c0",
+      "nome": "Cedro Distribuidora"
+    },
+    {
+      "id": "c1",
+      "nome": "Casa Mantiqueira"
+    },
+    {
+      "id": "c2",
+      "nome": "Armazém Horizonte"
+    },
+    {
+      "id": "c3",
+      "nome": "Oficina do Vale"
+    },
+    {
+      "id": "c4",
+      "nome": "Comercial Aurora"
+    },
+    {
+      "id": "c5",
+      "nome": "Mercado das Flores"
+    }
+  ],
+  "vendedores": [
+    {
+      "id": "v-marina",
+      "nome": "Marina Costa",
+      "equipeId": "sul"
+    },
+    {
+      "id": "v-caio",
+      "nome": "Caio Almeida",
+      "equipeId": "sul"
+    },
+    {
+      "id": "v-luana",
+      "nome": "Luana Brito",
+      "equipeId": "norte"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "p101",
+      "numero": "P-101",
+      "vendedorId": "v-marina",
+      "clienteId": "c0",
+      "emissao": "2026-11-26",
+      "entregaPrevista": "2026-12-04",
+      "cancelado": false,
+      "valorCentavos": 396675
+    },
+    {
+      "id": "p102",
+      "numero": "P-102",
+      "vendedorId": "v-marina",
+      "clienteId": "c1",
+      "emissao": "2026-12-01",
+      "entregaPrevista": "2026-12-08",
+      "cancelado": false,
+      "valorCentavos": 225393
+    },
+    {
+      "id": "p103",
+      "numero": "P-103",
+      "vendedorId": "v-caio",
+      "clienteId": "c2",
+      "emissao": "2026-11-21",
+      "entregaPrevista": "2026-12-03",
+      "cancelado": false,
+      "valorCentavos": 131641
+    },
+    {
+      "id": "p104",
+      "numero": "P-104",
+      "vendedorId": "v-luana",
+      "clienteId": "c3",
+      "emissao": "2026-11-24",
+      "entregaPrevista": "2026-12-04",
+      "cancelado": false,
+      "valorCentavos": 683051
+    },
+    {
+      "id": "p105",
+      "numero": "P-105",
+      "vendedorId": "v-marina",
+      "clienteId": "c1",
+      "emissao": "2026-11-15",
+      "entregaPrevista": "2026-12-02",
+      "cancelado": true,
+      "valorCentavos": 692099
+    },
+    {
+      "id": "p106",
+      "numero": "P-106",
+      "vendedorId": "v-caio",
+      "clienteId": "c1",
+      "emissao": "2026-11-16",
+      "entregaPrevista": "2026-11-29",
+      "cancelado": false,
+      "valorCentavos": 537979
+    },
+    {
+      "id": "p107",
+      "numero": "P-107",
+      "vendedorId": "v-luana",
+      "clienteId": "c3",
+      "emissao": "2026-11-24",
+      "entregaPrevista": "2026-12-03",
+      "cancelado": false,
+      "valorCentavos": 814028
+    },
+    {
+      "id": "p108",
+      "numero": "P-108",
+      "vendedorId": "v-marina",
+      "clienteId": "c5",
+      "emissao": "2026-11-16",
+      "entregaPrevista": "2026-12-02",
+      "cancelado": false,
+      "valorCentavos": 961436
+    },
+    {
+      "id": "p109",
+      "numero": "P-109",
+      "vendedorId": "v-caio",
+      "clienteId": "c0",
+      "emissao": "2026-11-23",
+      "entregaPrevista": "2026-11-30",
+      "cancelado": false,
+      "valorCentavos": 870209
+    },
+    {
+      "id": "p110",
+      "numero": "P-110",
+      "vendedorId": "v-luana",
+      "clienteId": "c0",
+      "emissao": "2026-11-15",
+      "entregaPrevista": "2026-12-03",
+      "cancelado": false,
+      "valorCentavos": 419390,
+      "entregaRealizada": "2026-12-01"
+    },
+    {
+      "id": "p111",
+      "numero": "P-111",
+      "vendedorId": "v-marina",
+      "clienteId": "c2",
+      "emissao": "2026-11-26",
+      "entregaPrevista": "2026-12-06",
+      "cancelado": false,
+      "valorCentavos": 196391
+    },
+    {
+      "id": "p112",
+      "numero": "P-112",
+      "vendedorId": "v-caio",
+      "clienteId": "c5",
+      "emissao": "2026-11-16",
+      "entregaPrevista": "2026-12-05",
+      "cancelado": true,
+      "valorCentavos": 641619
+    },
+    {
+      "id": "p113",
+      "numero": "P-113",
+      "vendedorId": "v-luana",
+      "clienteId": "c2",
+      "emissao": "2026-11-24",
+      "entregaPrevista": "2026-12-01",
+      "cancelado": false,
+      "valorCentavos": 310336
+    },
+    {
+      "id": "p114",
+      "numero": "P-114",
+      "vendedorId": "v-marina",
+      "clienteId": "c3",
+      "emissao": "2026-11-24",
+      "entregaPrevista": "2026-12-02",
+      "cancelado": false,
+      "valorCentavos": 495343
+    },
+    {
+      "id": "p115",
+      "numero": "P-115",
+      "vendedorId": "v-caio",
+      "clienteId": "c3",
+      "emissao": "2026-11-16",
+      "entregaPrevista": "2026-12-03",
+      "cancelado": false,
+      "valorCentavos": 257386,
+      "entregaRealizada": "2026-12-01"
+    },
+    {
+      "id": "p116",
+      "numero": "P-116",
+      "vendedorId": "v-luana",
+      "clienteId": "c2",
+      "emissao": "2026-11-20",
+      "entregaPrevista": "2026-12-03",
+      "cancelado": false,
+      "valorCentavos": 765320
+    },
+    {
+      "id": "p117",
+      "numero": "P-117",
+      "vendedorId": "v-marina",
+      "clienteId": "c5",
+      "emissao": "2026-11-22",
+      "entregaPrevista": "2026-12-09",
+      "cancelado": false,
+      "valorCentavos": 546134
+    },
+    {
+      "id": "p118",
+      "numero": "P-118",
+      "vendedorId": "v-caio",
+      "clienteId": "c2",
+      "emissao": "2026-11-25",
+      "entregaPrevista": "2026-12-06",
+      "cancelado": false,
+      "valorCentavos": 188201
+    },
+    {
+      "id": "p119",
+      "numero": "P-119",
+      "vendedorId": "v-luana",
+      "clienteId": "c5",
+      "emissao": "2026-11-22",
+      "entregaPrevista": "2026-12-10",
+      "cancelado": true,
+      "valorCentavos": 191546
+    },
+    {
+      "id": "p120",
+      "numero": "P-120",
+      "vendedorId": "v-marina",
+      "clienteId": "c5",
+      "emissao": "2026-11-16",
+      "entregaPrevista": "2026-12-10",
+      "cancelado": false,
+      "valorCentavos": 377368,
+      "entregaRealizada": "2026-12-01"
+    },
+    {
+      "id": "p121",
+      "numero": "P-121",
+      "vendedorId": "v-caio",
+      "clienteId": "c5",
+      "emissao": "2026-11-21",
+      "entregaPrevista": "2026-12-03",
+      "cancelado": false,
+      "valorCentavos": 84920
+    },
+    {
+      "id": "p122",
+      "numero": "P-122",
+      "vendedorId": "v-luana",
+      "clienteId": "c3",
+      "emissao": "2026-11-15",
+      "entregaPrevista": "2026-12-08",
+      "cancelado": false,
+      "valorCentavos": 141528
+    }
+  ]
+}

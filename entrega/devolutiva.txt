@@ -1,0 +1,19 @@
+Assunto: Desafio de Design Engineer | Carteira de pedidos
+
+Olá, equipe Areco,
+
+Escolhi uma pergunta do dia a dia comercial para guiar o desafio: quais pedidos ainda precisam ser entregues nesta semana? Para quem atende o cliente, a diferença entre a data de emissão e a previsão de entrega muda a resposta.
+
+Implementei o protótipo em React, TypeScript e Tailwind, com dados fictícios. No vídeo, mostro essa diferença na carteira de Marina. O pedido P-101 foi emitido em novembro e tem entrega prevista para 4 de dezembro. Quando Marina consulta as entregas em aberto da semana, ele aparece entre os quatro pedidos do relatório. Conferi os quatro registros e o total de R$ 20.498,45 no PDF baixado pelo histórico.
+
+A melhoria que propus foi permitir que Marina peça o recorte em português e veja quais filtros o sistema entendeu. O assistente local faz a sugestão. Marina revisa, aplica ou descarta os critérios e decide quando gerar o PDF. A demonstração também mostra como retomar a tarefa depois de uma falha simulada e como a administradora consulta o registro da execução.
+
+O próximo passo seria observar analistas comerciais realizando essa mesma tarefa. Eu acompanharia se chegam ao PDF sem ajuda, quanto tempo levam e como explicam por que um pedido entrou.
+
+Código, discovery e instruções de execução
+https://github.com/jorgelisboa/areco-carteira-de-pedidos
+
+Vídeo da demonstração (2min45s)
+https://raw.githubusercontent.com/jorgelisboa/areco-carteira-de-pedidos/main/entrega/Areco-Carteira-de-pedidos.mp4
+
+Agradeço pela oportunidade e fico à disposição para conversar sobre as decisões do protótipo.
